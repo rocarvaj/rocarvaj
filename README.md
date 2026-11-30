@@ -5,7 +5,7 @@
 - 📫 rodolfo DOT lajavrac (in reverse order) AT uai DOT cl
 
 ### Who? ###
-I'm a Teaching Assistant Professor at the School of Business at [Universidad Adolfo Iba&ntilde;ez](http://www.uai.cl/facultades-y-carreras/escuela-de-negocios). I have a MS in Operations Research from [ISyE - GATech](http://www.isye.gatech.edu) and an 
+I'm an Associate Teaching Professor at the School of Business at [Universidad Adolfo Iba&ntilde;ez](http://www.uai.cl/facultades-y-carreras/escuela-de-negocios). I have a MS in Operations Research from [ISyE - GATech](http://www.isye.gatech.edu) and an 
 I studied Mathematical Engineering (Applied Math) at [Universidad de Chile](http://www.dim.uchile.cl).
 
 ### Interests ###
